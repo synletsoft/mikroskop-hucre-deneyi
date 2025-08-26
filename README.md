@@ -1,2 +1,0 @@
-# mikroskop-hucre-deneyi
-

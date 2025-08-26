@@ -8,6 +8,8 @@ self.C3_GetObjectRefTable = function () {
 		C3.Behaviors.DragnDrop,
 		C3.Plugins.Text,
 		C3.Plugins.skymen_mask,
+		C3.Plugins.Arr,
+		C3.Plugins.Audio,
 		C3.Plugins.Touch.Cnds.OnTouchObject,
 		C3.Plugins.Sprite.Cnds.CompareFrame,
 		C3.Plugins.System.Acts.Wait,
@@ -44,6 +46,14 @@ self.C3_GetObjectRefTable = function () {
 		C3.Plugins.System.Cnds.Compare,
 		C3.Plugins.Sprite.Acts.SetEffectParam,
 		C3.Plugins.System.Cnds.OnLayoutStart,
+		C3.Plugins.Arr.Acts.SplitString,
+		C3.Plugins.Arr.Acts.Shuffle,
+		C3.Plugins.Arr.Exps.At,
+		C3.Plugins.Sprite.Cnds.IsVisible,
+		C3.Plugins.Arr.Cnds.CompareSize,
+		C3.Plugins.Audio.Acts.Play,
+		C3.Plugins.Sprite.Acts.SetEffectEnabled,
+		C3.Plugins.Arr.Acts.Delete,
 		C3.Plugins.System.Acts.SetBoolVar,
 		C3.Plugins.System.Cnds.CompareBoolVar,
 		C3.Plugins.System.Exps.loadingprogress,
@@ -89,10 +99,13 @@ self.C3_JsPropNameTable = [
 	{answerBtn: 0},
 	{powerBtn: 0},
 	{hucreBg: 0},
+	{randomArray: 0},
+	{Audio: 0},
 	{sliderOdak: 0},
 	{sliderObjektif: 0},
 	{OdakSection: 0},
 	{ObjektifSection: 0},
+	{preparatKey: 0},
 	{isLoader: 0}
 ];
 
@@ -131,5 +144,7 @@ self.InstanceType = {
 	vida: class extends self.ISpriteInstance {},
 	answerBtn: class extends self.ISpriteInstance {},
 	powerBtn: class extends self.ISpriteInstance {},
-	hucreBg: class extends self.ISpriteInstance {}
+	hucreBg: class extends self.ISpriteInstance {},
+	randomArray: class extends self.IArrayInstance {},
+	Audio: class extends self.IInstance {}
 }
